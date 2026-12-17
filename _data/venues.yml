@@ -39,3 +39,7 @@
 "JOSS":
   url: https://joss.theoj.org/
   color: "#599F46"
+
+"Soft Matter":
+  url: https://pubs.rsc.org/sm/
+  color: "#1A436E"

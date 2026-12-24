@@ -3,7 +3,7 @@ order: 1
 image: people/2023usgp.png
 image_circular: false
 # Contact icons (omit any you don't want). Email is auto-obfuscated.
-email: wei.wang@jhu.edu
+email: wwang1@tsinghua.edu.cn
 scholar: zvd30L4AAAAJ # Google Scholar user id
 website: https://wwang721.com
 github: wwang721
@@ -17,4 +17,4 @@ bluesky: wwang721.bsky.social
 
 <div class="spacer"></div>
 
-<span class="fadedmednote">Graduate student &middot; Department of Physics &amp; Astronomy<br>Johns Hopkins University</span>
+<span class="fadedmednote">Postdoctoral Fellow | Shuimu Scholar (水木学者)<br>Department of Engineering Mechanics, Tsinghua University</span>
